@@ -1,0 +1,67 @@
+# ---------- Python ----------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# ---------- 虚拟环境 ----------
+venv/
+.venv/
+env/
+ENV/
+.env
+
+# ---------- IDE ----------
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# ---------- 运行时产物 ----------
+logs/
+*.log
+session_dumps/
+recordings/
+.tmp/
+
+# ---------- 模型缓存 ----------
+# FunASR / ModelScope 模型默认下到 ~/.cache/modelscope（不在仓库里），
+# 但万一下载脚本或自定义路径指到工程内，取消下行注释：
+# models/
+# .cache/
+
+# ---------- 调试/一次性脚本 ----------
+# 这些是开发时跑过的诊断/冒烟/录音脚本，不是项目正式代码
+src/diag.py
+src/diag2.py
+src/smoke_test.py
+src/smoke_test2.py
+src/test_record.py
+src/download_models.py
+
+# ---------- Windows ----------
+Thumbs.db
+desktop.ini
+
+# ---------- 快捷方式安装器 ----------
+# 这条不是源文件，是本机用的桌面快捷方式安装脚本（路径是硬编码的）
+src/_make_shortcut.ps1
